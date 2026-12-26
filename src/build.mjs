@@ -147,7 +147,7 @@ ${body}
   </div>
   <div class="wrap footer-bottom">
     <span>© 2026 FuyoDati · Bonnets à Dakar</span>
-    <span>Site réalisé par <a href="https://www.debery-tech.com" target="_blank" rel="noopener">Debery Tech</a></span>
+    <span>Site entièrement réalisé par <a href="https://www.debery-tech.com" target="_blank" rel="noopener">Debery Tech</a></span>
   </div>
 </footer>
 <a class="wa-float" href="${wa("Bonjour FuyoDati, je souhaite commander un bonnet.")}" target="_blank" rel="noopener" aria-label="Commander sur WhatsApp">${icon.wa}</a>
